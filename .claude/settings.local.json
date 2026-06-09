@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(claude mcp add magic --scope user --env API_KEY=\"95c3f0ca66c7be1fdf9919ba3a61e932018324700c47f615ed834a0d5e45ff67\" -- npx -y @21st-dev/magic@latest)",
+      "PowerShell(\\(Get-Command claude -ErrorAction SilentlyContinue\\).Source; \\(Get-Command claude.exe -ErrorAction SilentlyContinue\\).Source; where.exe claude 2>$null)",
+      "PowerShell(npm install -g uipro-cli 2>&1)",
+      "PowerShell(uipro init --ai claude --global 2>&1)",
+      "PowerShell(uipro --help 2>&1)",
+      "PowerShell(uipro init --help 2>&1)",
+      "PowerShell(git clone --depth 1 https://github.com/obra/superpowers \"$env:TEMP\\\\superpowers\" 2>&1)",
+      "WebSearch",
+      "PowerShell($skillDir = \"C:\\\\Users\\\\acer\\\\OneDrive - NSBM\\\\Desktop\\\\hdb\\\\.claude\\\\skills\\\\frontend-design\"; New-Item -ItemType Directory -Force $skillDir | Out-Null; Invoke-WebRequest -Uri \"https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md\" -OutFile \"$skillDir\\\\SKILL.md\"; Invoke-WebRequest -Uri \"https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/LICENSE.txt\" -OutFile \"$skillDir\\\\LICENSE.txt\"; Write-Output \"Done\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/en)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)"
+    ]
+  }
+}
