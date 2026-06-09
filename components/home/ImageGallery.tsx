@@ -44,7 +44,7 @@ export default function ImageGallery() {
               initial={{ opacity: 0, filter: 'blur(12px)' }}
               animate={{ opacity: 1, filter: 'blur(0px)' }}
               exit={{ opacity: 0, filter: 'blur(12px)' }}
-              transition={{ duration: 1.1, ease: [0.4, 0, 0.2, 1] }}
+              transition={{ duration: 1.1, ease: "easeInOut" }}
             >
               {/* Ken Burns slow zoom on the image */}
               <motion.img

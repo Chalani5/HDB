@@ -20,7 +20,7 @@ function AnimSection({ children, className = '', delay = 0, variants = fadeUp }:
   return (
     <motion.div ref={ref} variants={variants} initial="hidden"
       animate={inView ? 'visible' : 'hidden'}
-      transition={{ duration: 0.65, delay, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ duration: 0.65, delay, ease: "easeInOut" }}
       className={className}>
       {children}
     </motion.div>
