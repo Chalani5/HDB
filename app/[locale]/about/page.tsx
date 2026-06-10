@@ -98,7 +98,7 @@ export default function AboutPage() {
     <div className="bg-white">
 
       {/* ── HERO ─────────────────────────────────────────── */}
-      <section className="relative bg-navy overflow-hidden pt-36 pb-32 px-4">
+      <section className="relative bg-navy overflow-hidden pt-24 sm:pt-36 pb-20 sm:pb-32 px-4">
         <motion.div animate={{x:[0,40,0],y:[0,-30,0]}} transition={{duration:10,repeat:Infinity,ease:'easeInOut'}}
           className="absolute -top-40 -right-40 w-[700px] h-[700px] bg-orange/10 rounded-full blur-3xl pointer-events-none"/>
         <motion.div animate={{x:[0,-30,0],y:[0,20,0]}} transition={{duration:12,repeat:Infinity,ease:'easeInOut'}}

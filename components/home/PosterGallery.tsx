@@ -205,7 +205,7 @@ function PosterSlide({ poster: p, locale }: { poster: Poster; locale: string }) 
       <div className={`absolute inset-0 ${p.overlay}`} />
 
       {/* Large decorative icon */}
-      <div className="absolute right-[8%] top-1/2 -translate-y-1/2 text-[180px] sm:text-[240px] opacity-[0.12] select-none pointer-events-none leading-none">
+      <div className="absolute right-[6%] top-1/2 -translate-y-1/2 text-[100px] sm:text-[180px] lg:text-[240px] opacity-[0.12] select-none pointer-events-none leading-none">
         {p.icon}
       </div>
 
@@ -215,7 +215,7 @@ function PosterSlide({ poster: p, locale }: { poster: Poster; locale: string }) 
 
       {/* Content */}
       <div className="relative z-10 h-full flex items-center">
-        <div className="max-w-7xl mx-auto px-8 sm:px-12 w-full pt-20">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 w-full pt-20 sm:pt-24">
 
           {/* Badge */}
           <div className="inline-flex items-center gap-2 text-white/80 text-sm font-bold mb-6 border border-white/20 bg-white/10 backdrop-blur px-4 py-1.5 rounded-full">
@@ -223,12 +223,12 @@ function PosterSlide({ poster: p, locale }: { poster: Poster; locale: string }) 
           </div>
 
           {/* Main heading */}
-          <h1 className="text-5xl sm:text-7xl lg:text-[80px] font-extrabold text-white leading-[1.0] tracking-tight mb-4 max-w-2xl" style={{ whiteSpace: 'pre-line' }}>
+          <h1 className="text-[2rem] sm:text-5xl lg:text-[80px] font-extrabold text-white leading-[1.1] tracking-tight mb-4 max-w-2xl" style={{ whiteSpace: 'pre-line' }}>
             {p.heading}
           </h1>
 
           {/* Sinhala */}
-          <p className="font-sinhala-body text-white/60 text-lg mb-8 max-w-md" style={{ whiteSpace: 'pre-line' }}>
+          <p className="font-sinhala-body text-white/60 text-base sm:text-lg mb-6 sm:mb-8 max-w-md" style={{ whiteSpace: 'pre-line' }}>
             {p.headingSi}
           </p>
 

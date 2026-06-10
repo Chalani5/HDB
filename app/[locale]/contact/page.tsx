@@ -137,7 +137,7 @@ export default function ContactPage() {
       {/* ══════════════════════════════════════════════════
           HERO
       ══════════════════════════════════════════════════ */}
-      <section className="relative bg-navy overflow-hidden pt-32 pb-28 px-4">
+      <section className="relative bg-navy overflow-hidden pt-24 sm:pt-32 pb-20 sm:pb-28 px-4">
         {/* Subtle background orbs */}
         <motion.div
           animate={{ x: [0, 24, 0], y: [0, -16, 0] }}
